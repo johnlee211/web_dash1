@@ -1,19 +1,77 @@
 ﻿weekday,weekday_ko,rank,webtoon_title,webtoon_url,webtoon_title_id,collected_at_kst,webtoon_author,adult_or_login_required,author_collect_status,serial_weekday_text,serial_weekdays,weekday_list,series_search_rank,series_title,series_title_raw,series_episode_info,series_total_episode_count,series_completion_status,series_author,series_author_raw,series_url,series_product_no,series_result_text,is_compilation,has_total_episode_info,match_score,match_reason,match_status,selected_rule,checked_candidate_count,series_download_text,series_download_count,download_status,mapping_source,needs_series_recheck
-mon,월,50,"그 여자, 그 남자, 또 다른 진심",https://comic.naver.com/webtoon/list?titleId=856744&tab=mon,856744,2026-12-07 15:46:50,네이버웹툰,False,ok,"월, 금 연재","mon,fri","mon,fri",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
-tue,화,11,인외 콤플렉스,https://comic.naver.com/webtoon/list?titleId=857023&tab=tue,857023,2026-12-07 15:46:51,네이버웹툰,False,ok,"화, 목, 일 연재","tue,thu,sun","tue,thu,sun",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
-tue,화,59,물약상인,https://comic.naver.com/webtoon/list?titleId=858021&tab=tue,858021,2026-12-07 15:46:51,리동,False,ok,연재,tue,tue,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-tue,화,116,너는 이대로 닿은 적도 없이,https://comic.naver.com/webtoon/list?titleId=844353&tab=tue,844353,2026-12-07 15:46:52,치자,False,ok,연재,tue,tue,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-tue,화,118,유사연애,https://comic.naver.com/webtoon/list?titleId=804653&tab=tue,804653,2026-12-07 15:46:52,여은,False,ok,연재,tue,tue,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-wed,수,52,회귀한 줄 모르고 구단이 방출함,https://comic.naver.com/webtoon/list?titleId=858228&tab=wed,858228,2026-12-07 15:46:53,머연,False,ok,연재,wed,wed,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-thu,목,12,인외 콤플렉스,https://comic.naver.com/webtoon/list?titleId=857023&tab=thu,857023,2026-12-07 15:46:54,네이버웹툰,False,ok,"화, 목, 일 연재","tue,thu,sun","tue,thu,sun",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
-thu,목,50,북부 전선에서 국밥으로 살아남기,https://comic.naver.com/webtoon/list?titleId=857904&tab=thu,857904,2026-12-07 15:46:55,영환,False,ok,연재,thu,thu,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-fri,금,40,"그 여자, 그 남자, 또 다른 진심",https://comic.naver.com/webtoon/list?titleId=856744&tab=fri,856744,2026-12-07 15:46:57,네이버웹툰,False,ok,"월, 금 연재","mon,fri","mon,fri",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
-fri,금,80,그 이야기는 죽어야 한다,https://comic.naver.com/webtoon/list?titleId=857968&tab=fri,857968,2026-12-07 15:46:57,구미호,False,ok,화 연재,tue,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-fri,금,83,캣나비,https://comic.naver.com/webtoon/list?titleId=857976&tab=fri,857976,2026-12-07 15:46:57,김어린,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-fri,금,114,앵클 브레이커,https://comic.naver.com/webtoon/list?titleId=842261&tab=fri,842261,2026-12-07 15:46:58,하하영,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sat,토,54,취업하고 싶었을 뿐인데,https://comic.naver.com/webtoon/list?titleId=858025&tab=sat,858025,2026-12-07 15:46:59,박씨,False,ok,연재,sat,sat,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sat,토,131,마왕 마석호,https://comic.naver.com/webtoon/list?titleId=842699&tab=sat,842699,2026-12-07 15:47:00,유비,False,ok,연재,sat,sat,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sun,일,10,인외 콤플렉스,https://comic.naver.com/webtoon/list?titleId=857023&tab=sun,857023,2026-12-07 15:47:00,네이버웹툰,False,ok,"화, 목, 일 연재","tue,thu,sun","tue,thu,sun",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
-sun,일,97,그 후의 남자,https://comic.naver.com/webtoon/list?titleId=858250&tab=sun,858250,2026-12-07 15:47:02,해삼,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sun,일,103,사랑하는 나의 동생에게,https://comic.naver.com/webtoon/list?titleId=857969&tab=sun,857969,2026-12-07 15:47:02,금서,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sun,일,110,Mickey x F1 정상을 향한 질주,https://comic.naver.com/webtoon/list?titleId=849113&tab=sun,849113,2026-12-07 15:47:02,Brandon Chen,False,ok,연재,sun,sun,,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
+mon,월,1,신체,https://comic.naver.com/webtoon/list?titleId=844058&tab=mon,844058,2026-12-14 21:55:57,,True,login_or_adult_required,,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,2,환생천마,https://comic.naver.com/webtoon/list?titleId=822657&tab=mon,822657,2026-12-14 21:55:58,JP,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,3,시한부 천재가 살아남는 법,https://comic.naver.com/webtoon/list?titleId=832703&tab=mon,832703,2026-12-14 21:55:58,JP,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,4,참교육,https://comic.naver.com/webtoon/list?titleId=758037&tab=mon,758037,2026-12-14 21:55:58,채용택,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,5,절대검감,https://comic.naver.com/webtoon/list?titleId=796075&tab=mon,796075,2026-12-14 21:55:58,김두루미,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,56,이직로그,https://comic.naver.com/webtoon/list?titleId=837659&tab=mon,837659,2026-12-14 21:55:59,우시목,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,57,"그 여자, 그 남자, 또 다른 진심",https://comic.naver.com/webtoon/list?titleId=856744&tab=mon,856744,2026-12-14 21:55:59,네이버웹툰,False,ok,"월, 금 연재","mon,fri","mon,fri",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
+mon,월,70,해피 페이스,https://comic.naver.com/webtoon/list?titleId=838569&tab=mon,838569,2026-12-14 21:55:59,이저녁,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,72,페일 블루 아이즈,https://comic.naver.com/webtoon/list?titleId=849898&tab=mon,849898,2026-12-14 21:55:59,,True,login_or_adult_required,,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,73,영애는 갓생이 싫어!,https://comic.naver.com/webtoon/list?titleId=856482&tab=mon,856482,2026-12-14 21:55:59,LICO,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,74,피폐물을 힐링물로 만드는 방법,https://comic.naver.com/webtoon/list?titleId=826381&tab=mon,826381,2026-12-14 21:55:59,,True,login_or_adult_required,,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,75,공포 쯔꾸르 생존기,https://comic.naver.com/webtoon/list?titleId=854133&tab=mon,854133,2026-12-14 21:55:59,LICO,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,76,오매불망,https://comic.naver.com/webtoon/list?titleId=849508&tab=mon,849508,2026-12-14 21:55:59,2L,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,77,라서드,https://comic.naver.com/webtoon/list?titleId=756140&tab=mon,756140,2026-12-14 21:55:59,감람,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,79,첩보원 악어새,https://comic.naver.com/webtoon/list?titleId=843425&tab=mon,843425,2026-12-14 21:55:59,배가봉,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,80,개같이 탈출,https://comic.naver.com/webtoon/list?titleId=814594&tab=mon,814594,2026-12-14 21:55:59,갬쟈,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,82,시간을 돌아온 황후의 납치 결혼,https://comic.naver.com/webtoon/list?titleId=834548&tab=mon,834548,2026-12-14 21:55:59,그리온,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,83,당신의 아이만 원합니다,https://comic.naver.com/webtoon/list?titleId=858002&tab=mon,858002,2026-12-14 21:55:59,마로제이,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,84,NPC를 죽였다,https://comic.naver.com/webtoon/list?titleId=846079&tab=mon,846079,2026-12-14 21:55:59,무공,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,85,모솔대첩,https://comic.naver.com/webtoon/list?titleId=833596&tab=mon,833596,2026-12-14 21:55:59,진자,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,86,남4친,https://comic.naver.com/webtoon/list?titleId=841069&tab=mon,841069,2026-12-14 21:55:59,올챙구리,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,87,제국 최고의 악녀를 사랑하게 되었습니다,https://comic.naver.com/webtoon/list?titleId=833908&tab=mon,833908,2026-12-14 21:55:59,아지,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,88,마왕의 빛나는 별,https://comic.naver.com/webtoon/list?titleId=843072&tab=mon,843072,2026-12-14 21:55:59,이잉간,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,89,지팔지꼰 연애록,https://comic.naver.com/webtoon/list?titleId=856116&tab=mon,856116,2026-12-14 21:55:59,읏차,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,90,Lv.99 흑염의 프린세스,https://comic.naver.com/webtoon/list?titleId=838075&tab=mon,838075,2026-12-14 21:55:59,YDR,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,91,어떻게 용사 이름이 아아아아,https://comic.naver.com/webtoon/list?titleId=842370&tab=mon,842370,2026-12-14 21:55:59,알그,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,92,마왕의 친구,https://comic.naver.com/webtoon/list?titleId=854402&tab=mon,854402,2026-12-14 21:55:59,스컬리,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,93,대표님의 남편이 되고 싶어,https://comic.naver.com/webtoon/list?titleId=839584&tab=mon,839584,2026-12-14 21:55:59,고잉,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,94,누가 죄인인가,https://comic.naver.com/webtoon/list?titleId=846782&tab=mon,846782,2026-12-14 21:55:59,,True,login_or_adult_required,,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,95,프로젝트 마르스,https://comic.naver.com/webtoon/list?titleId=837999&tab=mon,837999,2026-12-14 21:55:59,영주,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,96,마귀공주,https://comic.naver.com/webtoon/list?titleId=852115&tab=mon,852115,2026-12-14 21:55:59,햄스터빵디,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,97,헤어져서 팝니다,https://comic.naver.com/webtoon/list?titleId=850709&tab=mon,850709,2026-12-14 21:55:59,헛둘,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,98,게임마스터,https://comic.naver.com/webtoon/list?titleId=832104&tab=mon,832104,2026-12-14 21:55:59,둥치,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,99,방과후 짝사랑 시네마,https://comic.naver.com/webtoon/list?titleId=854366&tab=mon,854366,2026-12-14 21:55:59,미킴,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,100,물고 뜯고 속이고,https://comic.naver.com/webtoon/list?titleId=854643&tab=mon,854643,2026-12-14 21:56:00,나음,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,101,채널명 : 구찬지아,https://comic.naver.com/webtoon/list?titleId=841486&tab=mon,841486,2026-12-14 21:56:00,김기현,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,102,미친 도련님은 일상이 계략,https://comic.naver.com/webtoon/list?titleId=855298&tab=mon,855298,2026-12-14 21:56:00,배조,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,103,기로의 밤,https://comic.naver.com/webtoon/list?titleId=853687&tab=mon,853687,2026-12-14 21:56:00,DOCI,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,104,한국에서 히어로 하기 힘들더라,https://comic.naver.com/webtoon/list?titleId=829666&tab=mon,829666,2026-12-14 21:56:00,이해력,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,105,공주는 헬스장에 간다,https://comic.naver.com/webtoon/list?titleId=852173&tab=mon,852173,2026-12-14 21:56:00,콕,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,106,박수진과 백서정,https://comic.naver.com/webtoon/list?titleId=854592&tab=mon,854592,2026-12-14 21:56:00,옹방,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,107,무벌전,https://comic.naver.com/webtoon/list?titleId=827322&tab=mon,827322,2026-12-14 21:56:00,노백,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,108,비터사이드 크렌베리스,https://comic.naver.com/webtoon/list?titleId=841755&tab=mon,841755,2026-12-14 21:56:00,챠콜,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,109,솔로스쿨,https://comic.naver.com/webtoon/list?titleId=824208&tab=mon,824208,2026-12-14 21:56:00,랑쓰,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,110,뻐꾸기는 운다,https://comic.naver.com/webtoon/list?titleId=850661&tab=mon,850661,2026-12-14 21:56:00,진요,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,111,사랑해줄까?,https://comic.naver.com/webtoon/list?titleId=854423&tab=mon,854423,2026-12-14 21:56:00,히히,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,112,달로 만든 아이,https://comic.naver.com/webtoon/list?titleId=784107&tab=mon,784107,2026-12-14 21:56:00,온윤,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,113,네 앞에서만 부끄러운 나는,https://comic.naver.com/webtoon/list?titleId=845496&tab=mon,845496,2026-12-14 21:56:00,김현아,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,114,"28, 청춘!",https://comic.naver.com/webtoon/list?titleId=853838&tab=mon,853838,2026-12-14 21:56:00,이나라,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,115,킬링가드,https://comic.naver.com/webtoon/list?titleId=853116&tab=mon,853116,2026-12-14 21:56:00,이제환,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,116,반도대탈출,https://comic.naver.com/webtoon/list?titleId=851869&tab=mon,851869,2026-12-14 21:56:00,카시모프,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,117,부활성녀,https://comic.naver.com/webtoon/list?titleId=853115&tab=mon,853115,2026-12-14 21:56:00,사리앵,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,118,슬로우 다이브,https://comic.naver.com/webtoon/list?titleId=839087&tab=mon,839087,2026-12-14 21:56:00,고다,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,119,웅녀님이 보우하사,https://comic.naver.com/webtoon/list?titleId=842322&tab=mon,842322,2026-12-14 21:56:00,영파카,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,120,철이 없어서 그래,https://comic.naver.com/webtoon/list?titleId=847435&tab=mon,847435,2026-12-14 21:56:00,심도수,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,121,트리거,https://comic.naver.com/webtoon/list?titleId=764480&tab=mon,764480,2026-12-14 21:56:00,고경빈,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,122,유체를 이탈하였습니다,https://comic.naver.com/webtoon/list?titleId=851839&tab=mon,851839,2026-12-14 21:56:00,이슬,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,123,전직 목사가 이세계에서 살아가는 법,https://comic.naver.com/webtoon/list?titleId=858503&tab=mon,858503,2026-12-14 21:56:00,지대공마법소년,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+tue,화,13,인외 콤플렉스,https://comic.naver.com/webtoon/list?titleId=857023&tab=tue,857023,2026-12-14 21:56:00,네이버웹툰,False,ok,"화, 목, 일 연재","tue,thu,sun","tue,thu,sun",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
+tue,화,60,몽상단편집,https://comic.naver.com/webtoon/list?titleId=858024&tab=tue,858024,2026-12-14 21:56:01,한지우,False,ok,연재,tue,tue,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+tue,화,66,남편의 동생과 결혼했다,https://comic.naver.com/webtoon/list?titleId=858584&tab=tue,858584,2026-12-14 21:56:01,둥댕,False,ok,연재,tue,tue,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+tue,화,102,SEA리어스 인 러브,https://comic.naver.com/webtoon/list?titleId=858424&tab=tue,858424,2026-12-14 21:56:02,네이버웹툰,False,ok,"화, 금 연재","tue,fri","tue,fri",,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+wed,수,84,최애와 강아디,https://comic.naver.com/webtoon/list?titleId=857943&tab=wed,857943,2026-12-14 21:56:04,YOON,False,ok,연재,wed,wed,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+wed,수,88,키드냅 게임,https://comic.naver.com/webtoon/list?titleId=858602&tab=wed,858602,2026-12-14 21:56:04,미세초,False,ok,연재,wed,wed,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+thu,목,12,인외 콤플렉스,https://comic.naver.com/webtoon/list?titleId=857023&tab=thu,857023,2026-12-14 21:56:04,네이버웹툰,False,ok,"화, 목, 일 연재","tue,thu,sun","tue,thu,sun",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
+thu,목,52,관상보는 변호사 한태주,https://comic.naver.com/webtoon/list?titleId=858652&tab=thu,858652,2026-12-14 21:56:05,LICO,False,ok,연재,thu,thu,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+thu,목,119,살아야 죽는 남자,https://comic.naver.com/webtoon/list?titleId=839582&tab=thu,839582,2026-12-14 21:56:06,차세기,False,ok,연재,thu,thu,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+fri,금,51,"그 여자, 그 남자, 또 다른 진심",https://comic.naver.com/webtoon/list?titleId=856744&tab=fri,856744,2026-12-14 21:56:07,네이버웹툰,False,ok,"월, 금 연재","mon,fri","mon,fri",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
+fri,금,57,천재 삼남매는 놀면서 무당파를 세웠다,https://comic.naver.com/webtoon/list?titleId=858553&tab=fri,858553,2026-12-14 21:56:07,성구,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+fri,금,95,SEA리어스 인 러브,https://comic.naver.com/webtoon/list?titleId=858424&tab=fri,858424,2026-12-14 21:56:08,네이버웹툰,False,ok,"화, 금 연재","tue,fri","tue,fri",,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+fri,금,115,아이돌리,https://comic.naver.com/webtoon/list?titleId=840875&tab=fri,840875,2026-12-14 21:56:08,로로,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sat,토,46,즉사기 들고 무림에 떨어지다,https://comic.naver.com/webtoon/list?titleId=858297&tab=sat,858297,2026-12-14 21:56:09,앵무새,False,ok,연재,sat,sat,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sun,일,10,인외 콤플렉스,https://comic.naver.com/webtoon/list?titleId=857023&tab=sun,857023,2026-12-14 21:56:11,네이버웹툰,False,ok,"화, 목, 일 연재","tue,thu,sun","tue,thu,sun",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
+sun,일,100,날 닮은 아이,https://comic.naver.com/webtoon/list?titleId=822111&tab=sun,822111,2026-12-14 21:56:13,플아다,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sun,일,103,악녀를 구매해 주셔서 감사합니다,https://comic.naver.com/webtoon/list?titleId=857026&tab=sun,857026,2026-12-14 21:56:13,견이,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sun,일,108,사이코패스 흑막과 파혼하는 50가지 방법,https://comic.naver.com/webtoon/list?titleId=847615&tab=sun,847615,2026-12-14 21:56:13,무지,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
