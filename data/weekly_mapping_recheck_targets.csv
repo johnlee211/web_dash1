@@ -1,16 +1,15 @@
 ﻿weekday,weekday_ko,rank,webtoon_title,webtoon_url,webtoon_title_id,collected_at_kst,webtoon_author,adult_or_login_required,author_collect_status,serial_weekday_text,serial_weekdays,weekday_list,series_search_rank,series_title,series_title_raw,series_episode_info,series_total_episode_count,series_completion_status,series_author,series_author_raw,series_url,series_product_no,series_result_text,is_compilation,has_total_episode_info,match_score,match_reason,match_status,selected_rule,checked_candidate_count,series_download_text,series_download_count,download_status,mapping_source,needs_series_recheck
-mon,월,123,암살용사,https://comic.naver.com/webtoon/list?titleId=858570&tab=mon,858570,2026-12-21 13:28:50,에토 슌지,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-tue,화,93,SEA리어스 인 러브,https://comic.naver.com/webtoon/list?titleId=858424&tab=tue,858424,2026-12-21 13:28:52,네이버웹툰,False,ok,"화, 금 연재","tue,fri","tue,fri",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
-tue,화,101,오늘 반찬은 고등어야,https://comic.naver.com/webtoon/list?titleId=858945&tab=tue,858945,2026-12-21 13:28:52,라라뮤,False,ok,연재,tue,tue,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-wed,수,16,빅딜,https://comic.naver.com/webtoon/list?titleId=858573&tab=wed,858573,2026-12-21 13:28:53,박태준,False,ok,연재,wed,wed,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-thu,목,18,종건교도소,https://comic.naver.com/webtoon/list?titleId=858390&tab=thu,858390,2026-12-21 13:28:57,박태준,False,ok,연재,thu,thu,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-fri,금,58,이번 생은 무역왕,https://comic.naver.com/webtoon/list?titleId=858628&tab=fri,858628,2026-12-21 13:29:01,성혜,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-fri,금,75,받아선 안 될 것을 받아버렸다,https://comic.naver.com/webtoon/list?titleId=858329&tab=fri,858329,2026-12-21 13:29:02,Studio 우리들,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-fri,금,77,펜홀더,https://comic.naver.com/webtoon/list?titleId=814587&tab=fri,814587,2026-12-21 13:29:02,이은재,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-fri,금,81,SEA리어스 인 러브,https://comic.naver.com/webtoon/list?titleId=858424&tab=fri,858424,2026-12-21 13:29:02,네이버웹툰,False,ok,"화, 금 연재","tue,fri","tue,fri",,,,,,,,,,,,False,False,0,,no_result,no_result,0,,,no_result,needs_series_search,True
-fri,금,113,당신의 완벽한 엔딩을 위하여,https://comic.naver.com/webtoon/list?titleId=843868&tab=fri,843868,2026-12-21 13:29:03,메리해피,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sat,토,94,태연한 거짓말,https://comic.naver.com/webtoon/list?titleId=858749&tab=sat,858749,2026-12-21 13:29:05,김언희,False,ok,연재,sat,sat,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sat,토,126,나의 구원이,https://comic.naver.com/webtoon/list?titleId=833415&tab=sat,833415,2026-12-21 13:29:06,이수이,False,ok,연재,sat,sat,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sun,일,85,CEO,https://comic.naver.com/webtoon/list?titleId=858953&tab=sun,858953,2026-12-21 13:29:08,광진,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sun,일,106,아무래도 결혼을 잘못한 것 같다,https://comic.naver.com/webtoon/list?titleId=817122&tab=sun,817122,2026-12-21 13:29:08,빗잘,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
-sun,일,109,짝남은 순순히 말하지 않는다,https://comic.naver.com/webtoon/list?titleId=858748&tab=sun,858748,2026-12-21 13:29:08,슴슴한평냉,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,121,밸런스 게임,https://comic.naver.com/webtoon/list?titleId=859379&tab=mon,859379,2026-12-28 14:10:21,,True,login_or_adult_required,,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+mon,월,122,너의 완두콩을 먹고 싶어!,https://comic.naver.com/webtoon/list?titleId=839082&tab=mon,839082,2026-12-28 14:10:21,니소라스,False,ok,연재,mon,mon,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+tue,화,90,새비지 앤 뷰티,https://comic.naver.com/webtoon/list?titleId=859003&tab=tue,859003,2026-12-28 14:10:23,크림빵디아,False,ok,연재,tue,tue,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+tue,화,97,엄마도 해줘,https://comic.naver.com/webtoon/list?titleId=859232&tab=tue,859232,2026-12-28 14:10:23,밥이랑,False,ok,"화, 금 연재","tue,fri","tue,fri",,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+wed,수,78,딱히 농사를 짓고 싶은 건 아니었는데요!,https://comic.naver.com/webtoon/list?titleId=858778&tab=wed,858778,2026-12-28 14:10:25,꿀생강차,False,ok,연재,wed,wed,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+wed,수,94,미아가 돌아왔다,https://comic.naver.com/webtoon/list?titleId=841491&tab=wed,841491,2026-12-28 14:10:25,귤다래,False,ok,연재,wed,wed,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+thu,목,66,요리전쟁,https://comic.naver.com/webtoon/list?titleId=858745&tab=thu,858745,2026-12-28 14:10:27,HO9,False,ok,연재,thu,thu,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+thu,목,102,용사 카리엘,https://comic.naver.com/webtoon/list?titleId=841236&tab=thu,841236,2026-12-28 14:10:28,김감준,False,ok,연재,thu,thu,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+fri,금,83,엄마도 해줘,https://comic.naver.com/webtoon/list?titleId=859232&tab=fri,859232,2026-12-28 14:10:30,밥이랑,False,ok,"화, 금 연재","tue,fri","tue,fri",,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+fri,금,85,부모를 버리는 법,https://comic.naver.com/webtoon/list?titleId=858994&tab=fri,858994,2026-12-28 14:10:31,이새벽,False,ok,연재,fri,fri,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sat,토,77,회귀한 마취과 의사는 모든 것이 쉽다,https://comic.naver.com/webtoon/list?titleId=858731&tab=sat,858731,2026-12-28 14:10:33,티쓴,False,ok,연재,sat,sat,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sun,일,42,시월드가 내게 집착한다,https://comic.naver.com/webtoon/list?titleId=785251&tab=sun,785251,2026-12-28 14:10:35,승우,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sun,일,76,골리앗의 딸,https://comic.naver.com/webtoon/list?titleId=858738&tab=sun,858738,2026-12-28 14:10:36,로밋,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
+sun,일,98,그레이마크,https://comic.naver.com/webtoon/list?titleId=829462&tab=sun,829462,2026-12-28 14:10:37,박태현,False,ok,연재,sun,sun,,,,,,,,,,,,,,,,,,,,,,needs_series_search,True
